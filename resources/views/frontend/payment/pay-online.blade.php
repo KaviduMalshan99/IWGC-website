@@ -129,6 +129,9 @@
         </div>
 
         <button class="btn btn-primary">Proceed to Pay</button>
+        <p class="mt-3 mb-0" style="font-size: 14px;">
+            <a href="{{ route('refund-policy') }}" target="_blank" rel="noopener">Read our Refund Policy</a>
+        </p>
     </form>
 
     <p class="footer-text">

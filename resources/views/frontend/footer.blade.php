@@ -216,6 +216,7 @@
                                 <li><a href="{{ route('privacy-policy') }}">Privacy Policy</a></li>
                                 <li><a href="{{ route('Cookies-Policy') }}">Cookies Policy</a></li>
                                 <li><a href="{{ route('Terms-and-Conditions') }}">Terms & Conditions</a></li>
+                                <li><a href="{{ route('refund-policy') }}">Refund Policy</a></li>
                             </ul>
                         </div>
                     </div>

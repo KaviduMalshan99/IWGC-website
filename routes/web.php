@@ -59,6 +59,10 @@ Route::get('/Cookies-Policy', function () {
     return view('frontend.Cookies-Policy');
 })->name('Cookies-Policy');
 
+Route::get('/refund-policy', function () {
+    return view('frontend.refund-policy');
+})->name('refund-policy');
+
 Route::get('/Qualifi-uk', function () {
     return view('frontend.qualifi');
 })->name('qualifi');

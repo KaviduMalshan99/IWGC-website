@@ -273,6 +273,7 @@ For a detailed overview of the application process, including necessary document
                             </a>
 
                             <p class="mt-3" style="font-size: 14px; color: #888;">PDF format | Approx. 5MB</p>
+                            <p class="mt-2" style="font-size: 14px;"><a href="{{ route('refund-policy') }}" style="color: #1b2954; text-decoration: underline;">Read our Refund Policy</a></p>
                         </div>
                     </div>
 
